@@ -6,10 +6,8 @@ Implementación en C++17 de una metaheurística GRASP con construcción aleatori
 
 ```bash
 g++ -O3 -march=native -std=c++17 grasp_clique.cpp -o grasp_clique
-```[cite: 15, 20]
 
 ## Uso
 
 ```bash
 ./grasp_clique <grafo_dimacs> <tiempo_seg> <alpha> <semilla> <max_swaps> <max_iter>
-```[cite: 20]
